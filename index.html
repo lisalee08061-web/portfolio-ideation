@@ -267,6 +267,10 @@ p{margin:0}
 .etype.news{background:var(--ink);color:var(--bg)}
 .etype.sns{background:var(--accent-soft);color:var(--accent)}
 .etype.case{border:1px solid var(--ink);color:var(--ink)}
+.bg-title{margin:0 0 8px;font-size:20px;font-weight:800;line-height:1.4}
+.bg-src{font-size:12px;color:var(--muted)}
+.etype.own{border:1.5px solid var(--accent);color:var(--accent);background:var(--accent-soft)}
+.own-note{font-size:13px;color:var(--muted);margin-top:4px}
 .esrc{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
 .ecaveat{display:block;margin-top:2px;font-size:12px;color:var(--accent)}
 .gap-note{display:flex;gap:10px;align-items:baseline;font-size:14px;margin-top:8px;padding:12px 14px;border:1.5px dashed var(--accent);border-radius:var(--r-sm)}
@@ -666,9 +670,10 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
     <article class="card" id="b-bg">
       <div class="sec-head"><span class="no">01</span><h3>기획 배경</h3></div>
       <div class="prose">
-        <p>유명 베이커리와 지역 빵집을 찾아다니는 ‘빵지순례’가 하나의 여행·소비 활동으로 자리 잡고 있습니다. 2026년 조사에서 응답자의 81.1%가 지역 빵집 방문 경험이 있었고, 55.3%가 빵지순례를 떠나보고 싶다고 답했습니다.</p>
-        <p>하지만 빵집마다 영업일과 영업시간, 대표 메뉴가 나오는 시점, 대기 방식이 모두 다릅니다. 여러 곳을 하루에 돌려면 위치와 거리만으로는 부족하고, 이 정보들을 함께 고려해 순서를 정해야 합니다.</p>
-        <p class="sub">대전시는 관광객의 빵집 직접 방문 수요를 반영해 시티투어를 빵집 중심 노선으로 개편했고, 대전 빵택시는 오픈 시간·예상 품절 시간·웨이팅을 고려해 동선을 짜 줍니다. 이런 코스 구성을 개인이 직접 하기는 어렵다는 점에서 출발합니다.</p>
+        <h4 class="bg-title">가고 싶은 빵집은 많은데, 코스 짜기가 막막해요</h4>
+        <p>하루에 여러 빵집을 돌아보는 ‘빵투어’가 4년 새 <b>7.8배</b> 늘 만큼, 빵지순례는 이제 하나의 여행이 됐어요.<br>하지만 가고 싶은 빵집을 지도에 잔뜩 저장해 두고도, 막상 코스를 짜려면 막막해요.<br>가게마다 다른 영업시간과 휴무일, 빵 나오는 시간, 웨이팅까지 하나씩 확인하고 동선을 직접 이어야 하죠.<br>겨우 짜서 찾아가도 줄이 너무 길거나 먹고 싶던 빵이 품절이라 헛걸음하기도 해요.</p>
+        <p>이런 번거로움과 헛걸음을 줄이기 위해, 취향과 조건만 고르면 대기 시간까지 고려해 하루 코스를 짜 주는 <b>빵지순례 코스 추천 앱</b>을 기획했어요.</p>
+        <p class="sub" style="font-size:12px">7.8배: 삼성카드 데이터랩, 하루 2곳 이상 유명 빵집 방문 회원 비중(2022→2026, 대전 결제 데이터)</p>
       </div>
     </article>
 
@@ -750,24 +755,24 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
       <div class="prose"><p class="sub">데스크 리서치를 바탕으로 빵지순례를 계획하고 실행하는 과정의 핵심 문제를 세 가지로 정의했습니다.</p></div>
       <div class="pains">
         <div class="pain">
-          <div class="pain-top"><span class="pid">P1</span><h4>여러 빵집을 방문하기 위한 효율적인 동선을 직접 찾아야 함</h4></div>
+          <div class="pain-top"><span class="pid">P1</span><h4>정보가 여기저기 흩어져 있어, 일일이 찾아 취합하는 데 시간이 걸리고 번거로움</h4></div>
           <div class="pain-body">
-            <p>거리만 보고 순서를 정하면 오픈 전에 도착하거나 대표 메뉴가 나오기 전에 지나치게 됩니다. 영업시간, 메뉴 판매 시점, 체류 시간, 이동 시간을 모두 따져 순서를 정하는 일을 사용자가 직접 해야 합니다.</p>
+            <p>영업일, 휴무일, 대표 빵 나오는 시간, 대기 방식이 매장 인스타, 지도 앱, 블로그, 웨이팅 앱에 제각각 흩어져 있습니다. 빵집마다 여러 곳을 다 뒤져 보고 정보를 모아야 하고, 후기마다 날짜가 달라 무엇이 최신인지도 헷갈립니다.</p>
+            <div class="ev"><span class="ev-l">근거</span><span>매장마다 다른 휴무일로 허탕 · 같은 브랜드도 매장마다 다른 대기 방식 · 지도 앱 영업 정보와 실제가 다름</span></div>
+          </div>
+        </div>
+        <div class="pain">
+          <div class="pain-top"><span class="pid">P2</span><h4>저장해 둔 빵집들을 거리와 시간에 맞춰 직접 동선으로 짜야 해서 피곤함</h4></div>
+          <div class="pain-body">
+            <p>거리만 보고 순서를 정하면 오픈 전에 도착하거나 대표 빵이 나오기 전에 지나치게 됩니다. 저장해 둔 곳들을 영업시간, 빵 나오는 시간, 체류 시간, 이동 시간에 맞춰 순서를 정하는 일을 사용자가 직접 해야 하고, 짜다 지쳐 한두 곳으로 타협하거나 포기하게 됩니다.</p>
             <div class="ev"><span class="ev-l">근거</span><span>‘효율 루트’ 게시물 공유 · 하루 여러 매장을 도는 ‘빵투어’ · 빵택시·빵시투어의 동선 대행</span></div>
           </div>
         </div>
         <div class="pain">
-          <div class="pain-top"><span class="pid">P2</span><h4>매장별 대기 인원, 예상 대기 시간, 휴무일 정보가 가게마다 크게 다름</h4></div>
+          <div class="pain-top"><span class="pid">P3</span><h4>기껏 계획해도, 자영업 매장이라 당일 품절·임시 휴무 같은 정보를 실시간으로 확인하기 어려움</h4></div>
           <div class="pain-body">
-            <p>영업일, 휴무일, 대기 접수 방식과 마감 시점이 매장마다 달라, 방문할 빵집마다 SNS와 지도 앱을 오가며 따로 확인해야 합니다.</p>
-            <div class="ev"><span class="ev-l">근거</span><span>오픈런·웨이팅 문화 확산 인식 69.6% · 휴무일 상이로 허탕 · 같은 브랜드도 매장마다 다른 대기 방식</span></div>
-          </div>
-        </div>
-        <div class="pain">
-          <div class="pain-top"><span class="pid">P3</span><h4>품절 여부나 대기 상황 같은 정보를 실시간으로 확인하기 어려움</h4></div>
-          <div class="pain-body">
-            <p>당일 라인업과 품절 여부는 매장 SNS에 올라오거나 현장에 가야 알 수 있습니다. 대기가 길어지거나 원하는 메뉴가 품절되면 남은 일정을 그 자리에서 다시 짜야 합니다.</p>
-            <div class="ev"><span class="ev-l">근거</span><span>정오에 147팀·최소 180분 대기 · 물량 절반 사전 예약 소진 · 웨이팅 앱 이용 이유 1위 ‘현재 대기 현황 확인’ 57.6%</span></div>
+            <p>개인이 운영하는 빵집이 많아 당일 라인업, 품절, 임시 휴무는 매장 SNS에 올라오거나 현장에 가야 알 수 있습니다. 긴 웨이팅이나 품절, 휴무를 도착해서야 알게 되면 헛걸음을 하고, 남은 일정을 그 자리에서 다시 짜야 합니다.</p>
+            <div class="ev"><span class="ev-l">근거</span><span>정오에 147팀·최소 180분 대기 · 이틀 연속 방문했지만 품절 · 임시 휴무는 인스타에만 공지 · 웨이팅 앱 이용 이유 1위 ‘현재 대기 현황 확인’ 57.6%</span></div>
           </div>
         </div>
       </div>
@@ -775,27 +780,18 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
 
     <article class="card" id="b-evidence">
       <div class="sec-head"><span class="no">04</span><h3>페인포인트 근거</h3></div>
-      <div class="prose"><p class="sub">세 가지 페인포인트를 뒷받침하는 설문, 기사, SNS 게시물을 모았습니다. 원문에서 수치와 발언을 직접 확인한 자료만 넣었습니다.</p></div>
+      <div class="prose"><p class="sub">세 가지 페인포인트를 뒷받침하는 설문, 기사, SNS 게시물을 모았습니다. 원문에서 수치와 발언을 직접 확인한 자료만 넣었습니다.</p><p class="own-note"><b>자체설문</b> 빵빵곡곡 사용자 설문 · 하루 2곳 이상 빵지순례 경험자 8명(전원 20대 여성) · 2026.12.28~29 · 구글폼. 표본이 작아 비율 대신 인원수로 표기했습니다.</p></div>
 
       <div class="ev-sum">
-        <div class="evs"><span class="pid">P1</span><b>동선 직접 구성</b><span class="cnt">설문 1 · 기사 3 · 사례 2</span><span class="lvl weak">정량 근거 부족</span></div>
-        <div class="evs"><span class="pid">P2</span><b>매장마다 다른 운영 정보</b><span class="cnt">설문 1 · 기사 3 · SNS 1</span><span class="lvl ok">근거 충분</span></div>
-        <div class="evs"><span class="pid">P3</span><b>실시간 확인의 어려움</b><span class="cnt">설문 1 · 기사 4 · SNS 1</span><span class="lvl ok">근거 충분</span></div>
+        <div class="evs"><span class="pid">P1</span><b>흩어진 정보 취합</b><span class="cnt">자체설문 1 · 설문 1 · 기사 3 · SNS 1</span><span class="lvl ok">근거 충분</span></div>
+        <div class="evs"><span class="pid">P2</span><b>동선 직접 구성의 피로</b><span class="cnt">자체설문 2 · 설문 1 · 기사 3 · 사례 2</span><span class="lvl ok">자체 설문으로 보강</span></div>
+        <div class="evs"><span class="pid">P3</span><b>당일 변수 실시간 확인</b><span class="cnt">자체설문 2 · 설문 2 · 기사 4 · SNS 1</span><span class="lvl ok">근거 충분</span></div>
       </div>
 
       <div class="evgroup">
-        <div class="evg-head"><span class="pid">P1</span><h4>여러 빵집을 방문하기 위한 효율적인 동선을 직접 찾아야 함</h4></div>
-        <div class="evrow"><span class="etype survey">설문</span><div><p>로컬 빵집 방문이 <b>필수 여행 코스</b>라는 응답 <b>60.0%</b>, 여행 시 유명 빵집을 <b>꼭 방문</b>한다는 응답 <b>51.9%</b>. 빵집이 여행 일정 안의 여러 방문지 중 하나로 계획되고 있습니다.</p><span class="esrc">엠브레인 트렌드모니터 빵지순례 인식 조사 · 전국 만 19~69세 1,000명 · 이투데이 2026.06.29 보도</span></div></div>
-        <div class="evrow"><span class="etype news">기사</span><div><p>방문객이 직접 정리한 <q>망원동 빵지순례 웨이팅 꿀팁&amp;동선</q>, <q>망원 빵지순례 효율 루트</q> 같은 게시물이 공유되고 있습니다. 매장 관계자는 <q>여러 곳을 돌면서 여기도 들른다</q>고 말했습니다.</p><span class="esrc">한국경제, 「웨이팅만 180분…」, 2025.11.09</span></div></div>
-        <div class="evrow"><span class="etype news">기사</span><div><p><q>‘빵투어’ 코스를 짜 하루 동안 여러 매장을 방문하는 소비자들도 적지 않다.</q></p><span class="esrc">르데스크, 「“평일에도 품절”…공덕역 ‘빵지순례’ 상권」, 2026.02.12</span></div></div>
-        <div class="evrow"><span class="etype news">기사</span><div><p>망원동 현장 취재에서 <q>2시간 동안 세 곳을 돌며 약 2만 9000원에 빵 여섯 개를 샀다.</q> 임시 휴무와 품절로 계획한 코스를 다 돌지 못했습니다.</p><span class="esrc">더팩트, 「[이상빈의 ‘현장’] ‘빵지순례’ 명소 망원동 빵집 거리」, 2025.11.20</span></div></div>
-        <div class="evrow"><span class="etype case">사례</span><div><p>대전 빵택시는 오픈 시간·예상 품절 시간·웨이팅을 고려해 동선을 대신 짜 주고, 대전시는 빵시투어를 빵집 중심 노선으로 개편했습니다. 동선 구성을 대신해 주는 서비스에 수요가 있다는 신호입니다.</p><span class="esrc">하퍼스 바자 2026.05.07 · 연합뉴스 2026.08.12</span></div></div>
-        <p class="gap-note"><b>보완 필요</b>동선을 직접 짜는 일이 얼마나 번거로운지 수치로 보여 주는 자료는 찾지 못했습니다. 사용자 설문과 인터뷰로 직접 확인해야 합니다.</p>
-      </div>
-
-      <div class="evgroup">
-        <div class="evg-head"><span class="pid">P2</span><h4>매장별 대기 인원, 예상 대기 시간, 휴무일 정보가 가게마다 크게 다름</h4></div>
-        <div class="evrow"><span class="etype survey">설문</span><div><p>응답자의 <b>69.6%</b>가 <q>빵지순례 열풍으로 과도한 오픈런과 웨이팅 문화가 퍼지고 있다</q>고 인식합니다.</p><span class="esrc">엠브레인 트렌드모니터 빵지순례 인식 조사 · 전국 만 19~69세 1,000명 · 이투데이 2026.06.29, 일요시사 2026.07.28 보도</span></div></div>
+        <div class="evg-head"><span class="pid">P1</span><h4>정보가 여기저기 흩어져 있어, 일일이 찾아 취합하는 데 시간이 걸리고 번거로움</h4></div>
+        <div class="evrow"><span class="etype own">자체설문</span><div><p>응답자 <b>8명 전원</b>이 인스타그램과 네이버 지도를 함께 쓰고, 1인당 평균 <b>3.6개</b> 채널에서 정보를 찾습니다. 가기 전에 영업시간(8명), 웨이팅 정도(7명), 실제 후기(7명), 대표 메뉴(6명)를 각각 확인합니다.</p><span class="esrc">빵빵곡곡 사용자 설문 · 경험자 8명 · 2026.12</span><span class="ecaveat">정보를 모으는 번거로움 점수는 평균 3.4/5로 보통 수준이라, 이 문제는 보조 근거로 씁니다.</span></div></div>
+        <div class="evrow"><span class="etype survey">설문</span><div><p>여행자의 <b>61%</b>가 <q>여러 앱과 웹사이트를 오가며 계획하는 과정이 복잡하다</q>고 답했습니다. 빵집 정보도 인스타, 지도 앱, 블로그, 웨이팅 앱에 나뉘어 있어 같은 문제가 생깁니다.</p><span class="esrc">Accenture, The Travel Industry's New Trip, 2024 · 8개 도시 여행자 8,079명</span><span class="ecaveat">빵집이 아닌 여행 계획 전반에 대한 국제 조사입니다.</span></div></div>
         <div class="evrow"><span class="etype news">기사</span><div><p>월요일에 왔다가 허탕을 친 방문객 사례와 함께 <q>휴무일이 상이하기 때문에 방문전 확인 또한 필수다.</q> 한 매장은 11~14시만 영업하고, <q>원격으로 80팀이 차면 마감하고, 현장은 100팀이면 마감한다.</q></p><span class="esrc">한국경제, 「웨이팅만 180분…」, 2025.11.09</span></div></div>
         <div class="evrow"><span class="etype news">기사</span><div><p>망원동에서 지도 검색 시 빵집 <b>30곳 이상</b>. 고정 휴무는 월·화가 많지만 <q>공지 없이 임시 휴무인 곳</q>도 많습니다. 직원은 <q>임시 휴무를 하는 건 매장마다 다른 사정</q>이라고 답했습니다.</p><span class="esrc">더팩트, 「[이상빈의 ‘현장’] ‘빵지순례’ 명소 망원동 빵집 거리」, 2025.11.20</span></div></div>
         <div class="evrow"><span class="etype news">기사</span><div><p>성심당은 <q>평일에도 30분 이상 대기가 잦</q>습니다. 같은 브랜드 안에서도 DCC점만 대기 시스템을 상시 운영하고, 롯데점·시루 매장은 제한적으로 운영하며, 본점은 도입하지 않았습니다. 매장마다 대기 방식이 다릅니다.</p><span class="esrc">대전일보, 「“골목·지하상가까지 이어진 줄”…성심당 ‘웨이팅’ 불편」, 2026.01.08</span></div></div>
@@ -803,8 +799,23 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
       </div>
 
       <div class="evgroup">
-        <div class="evg-head"><span class="pid">P3</span><h4>품절 여부나 대기 상황 같은 정보를 실시간으로 확인하기 어려움</h4></div>
+        <div class="evg-head"><span class="pid">P2</span><h4>저장해 둔 빵집들을 거리와 시간에 맞춰 직접 동선으로 짜야 해서 피곤함</h4></div>
+        <div class="evrow"><span class="etype own">자체설문</span><div><p>8명 중 <b>6명</b>이 <q>계획 짜기가 귀찮아서 가려던 곳을 빼거나 일정을 미룬 적이 있다</q>고 답했습니다. 7명은 빵집을 11곳 이상 저장해 두었지만, <b>8명 전원</b>이 저장한 곳의 절반 이하만 가 봤습니다. 5명은 코스 하나를 짜는 데 30분 이상 걸립니다.</p><span class="esrc">빵빵곡곡 사용자 설문 · 경험자 8명 · 2026.12</span></div></div>
+        <div class="evrow"><span class="etype own">자체설문</span><div><p>가장 귀찮았던 순간을 적은 답 7개 중 <b>6개</b>가 동선 이야기였습니다. <q>같은 지역 내에 있어도 위치가 여기저기 흩어져있으면 하나하나 찾아다니기 귀찮은 것 같아요</q> <q>가고 싶은 가게 간의 이동 동선을 정리하는 과정, 품절되는 시간 등을 고려한 방문 순서 등을 정리하는 과정이 귀찮았습니다.</q></p><span class="esrc">빵빵곡곡 사용자 설문 서술형 응답 · 2026.12</span></div></div>
+        <div class="evrow"><span class="etype survey">설문</span><div><p>로컬 빵집 방문이 <b>필수 여행 코스</b>라는 응답 <b>60.0%</b>, 여행 시 유명 빵집을 <b>꼭 방문</b>한다는 응답 <b>51.9%</b>. 빵집이 여행 일정 안의 여러 방문지 중 하나로 계획되고 있습니다.</p><span class="esrc">엠브레인 트렌드모니터 빵지순례 인식 조사 · 전국 만 19~69세 1,000명 · 이투데이 2026.06.29 보도</span></div></div>
+        <div class="evrow"><span class="etype news">기사</span><div><p>방문객이 직접 정리한 <q>망원동 빵지순례 웨이팅 꿀팁&amp;동선</q>, <q>망원 빵지순례 효율 루트</q> 같은 게시물이 공유되고 있습니다. 매장 관계자는 <q>여러 곳을 돌면서 여기도 들른다</q>고 말했습니다.</p><span class="esrc">한국경제, 「웨이팅만 180분…」, 2025.11.09</span></div></div>
+        <div class="evrow"><span class="etype news">기사</span><div><p><q>‘빵투어’ 코스를 짜 하루 동안 여러 매장을 방문하는 소비자들도 적지 않다.</q></p><span class="esrc">르데스크, 「“평일에도 품절”…공덕역 ‘빵지순례’ 상권」, 2026.02.12</span></div></div>
+        <div class="evrow"><span class="etype news">기사</span><div><p>망원동 현장 취재에서 <q>2시간 동안 세 곳을 돌며 약 2만 9000원에 빵 여섯 개를 샀다.</q> 임시 휴무와 품절로 계획한 코스를 다 돌지 못했습니다.</p><span class="esrc">더팩트, 「[이상빈의 ‘현장’] ‘빵지순례’ 명소 망원동 빵집 거리」, 2025.11.20</span></div></div>
+        <div class="evrow"><span class="etype case">사례</span><div><p>대전 빵택시는 오픈 시간·예상 품절 시간·웨이팅을 고려해 동선을 대신 짜 주고, 대전시는 빵시투어를 빵집 중심 노선으로 개편했습니다. 동선 구성을 대신해 주는 서비스에 수요가 있다는 신호입니다.</p><span class="esrc">하퍼스 바자 2026.05.07 · 연합뉴스 2026.08.12</span></div></div>
+        <p class="gap-note"><b>남은 과제</b>자체 설문으로 방향은 확인했지만 표본이 8명입니다. 인터뷰로 실제 코스 짜는 과정을 관찰해 보완합니다.</p>
+      </div>
+
+      <div class="evgroup">
+        <div class="evg-head"><span class="pid">P3</span><h4>기껏 계획해도, 자영업 매장이라 당일 품절·임시 휴무 같은 정보를 실시간으로 확인하기 어려움</h4></div>
+        <div class="evrow"><span class="etype own">자체설문</span><div><p><b>8명 전원</b>이 웨이팅·품절·휴무로 헛걸음한 적이 있습니다. 원인은 <b>대표 메뉴 품절(7명)</b>이 웨이팅(5명)보다 많았습니다. 하지만 가기 전에 품절 여부를 확인하는 사람은 3명, 빵 나오는 시간을 확인하는 사람은 1명뿐이었습니다. 헛걸음한 뒤에는 7명이 다른 빵집으로 갔습니다.</p><span class="esrc">빵빵곡곡 사용자 설문 · 경험자 8명 · 2026.12</span></div></div>
+        <div class="evrow"><span class="etype own">자체설문</span><div><p><q>웨이팅을 오래 하고 들어갔는데 먹고 싶은 메뉴가 품절이고, 남아있는 빵도 거의 없어서 빈손으로 나왔을 때가 가장 기억납니다</q> <q>재고가 남았는지 물어보려고 전화해도 받지 않아서 찾아갔는데 이미 품절되어서 구매하지 못했던 경험이 있습니다</q></p><span class="esrc">빵빵곡곡 사용자 설문 서술형 응답 · 2026.12</span></div></div>
         <div class="evrow"><span class="etype survey">설문</span><div><p>식당 웨이팅 앱을 쓰는 이유 1위는 <q>현재 식당의 웨이팅(대기) 현황을 확인할 수 있어서</q>(<b>57.6%</b>)이고, <b>86.6%</b>가 앞으로도 웨이팅 앱을 쓰겠다고 답했습니다. 실시간 대기 정보에 대한 수요를 보여 줍니다.</p><span class="esrc">엠브레인 트렌드모니터 시간 절약 서비스 U&amp;A 조사 · 전국 만 19~59세 1,000명 · 2023.07</span><span class="ecaveat">식당 대상 조사이며 빵집에 한정된 결과는 아닙니다.</span></div></div>
+        <div class="evrow"><span class="etype survey">설문</span><div><p>응답자의 <b>69.6%</b>가 <q>빵지순례 열풍으로 과도한 오픈런과 웨이팅 문화가 퍼지고 있다</q>고 인식합니다.</p><span class="esrc">엠브레인 트렌드모니터 빵지순례 인식 조사 · 전국 만 19~69세 1,000명 · 이투데이 2026.06.29, 일요시사 2026.07.28 보도</span></div></div>
         <div class="evrow"><span class="etype news">기사</span><div><p>정오 기준 <b>147팀</b> 대기, 예상 대기 시간 <b>최소 180분</b>. 원격 웨이팅은 이미 마감됐습니다. 방문객들은 인스타그램 ‘오늘의 라인업’을 확인한 뒤 줄을 섭니다.</p><span class="esrc">한국경제, 「웨이팅만 180분…」, 2025.11.09 · 캐치테이블 기준</span></div></div>
         <div class="evrow"><span class="etype news">기사</span><div><p>한 매장은 <q>전체 물량의 절반가량</q>이 네이버 사전 예약으로 소진됩니다. 기자가 평일 오후에 이틀 연속 방문했지만 모두 품절이었고, 오후 4시 매대에는 ‘품절’ 표시가 붙어 있었습니다.</p><span class="esrc">르데스크, 「“평일에도 품절”…공덕역 ‘빵지순례’ 상권」, 2026.02.12</span></div></div>
         <div class="evrow"><span class="etype news">기사</span><div><p>인기 매장은 오전에 이미 앱 예약이 마감됐습니다. 방문객은 <q>임시 휴무를 하면 인스타그램 계정에 올린다고 하더라</q>며 지도 앱에도 반영되길 바랐습니다.</p><span class="esrc">더팩트, 「[이상빈의 ‘현장’] ‘빵지순례’ 명소 망원동 빵집 거리」, 2025.11.20</span></div></div>
@@ -872,8 +883,8 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
           <div class="p-pains">
             <span class="p-sub">핵심 페인포인트</span>
             <div class="pp-grid">
-              <div class="pp"><span class="pp-id">A1 <i>P1</i></span><b>즉흥적으로 떠나서 세밀한 코스를 짤 시간이 없음</b><p>휴강 공지를 보고 30분 안에 나가야 하는데, 여러 빵집의 순서와 시간을 머릿속으로 계산해야 한다. 결국 저장해둔 한두 곳만 찍고 무작정 출발한다.</p><span class="pp-ev">망원 3대 빵집을 도는 데 약 5시간, ‘효율 루트’ 게시물이 따로 공유됨 (한국경제 2025.11)</span></div>
-              <div class="pp"><span class="pp-id">A2 <i>P2·P3</i></span><b>품절·웨이팅을 실시간으로 꼼꼼히 확인하기 어려움</b><p>당일 라인업과 품절 소식은 매장 인스타에, 원격 웨이팅 현황은 캐치테이블에 따로 있다. 빵집마다 앱을 번갈아 열어야 하는데, 급하게 나가다 보면 하나는 꼭 빠뜨린다.</p><span class="pp-ev">정오 147팀·최소 180분 대기, 원격 웨이팅 마감 (한국경제 2025.11) · 오후 4시 매대에 ‘품절’ 표시 (르데스크 2026.02)</span></div>
+              <div class="pp"><span class="pp-id">A1 <i>P2</i></span><b>즉흥적으로 떠나서 세밀한 코스를 짤 시간이 없음</b><p>휴강 공지를 보고 30분 안에 나가야 하는데, 여러 빵집의 순서와 시간을 머릿속으로 계산해야 한다. 결국 저장해둔 한두 곳만 찍고 무작정 출발한다.</p><span class="pp-ev">망원 3대 빵집을 도는 데 약 5시간, ‘효율 루트’ 게시물이 따로 공유됨 (한국경제 2025.11)</span></div>
+              <div class="pp"><span class="pp-id">A2 <i>P1·P3</i></span><b>품절·웨이팅을 실시간으로 꼼꼼히 확인하기 어려움</b><p>당일 라인업과 품절 소식은 매장 인스타에, 원격 웨이팅 현황은 캐치테이블에 따로 있다. 빵집마다 앱을 번갈아 열어야 하는데, 급하게 나가다 보면 하나는 꼭 빠뜨린다.</p><span class="pp-ev">정오 147팀·최소 180분 대기, 원격 웨이팅 마감 (한국경제 2025.11) · 오후 4시 매대에 ‘품절’ 표시 (르데스크 2026.02)</span></div>
               <div class="pp"><span class="pp-id">A3</span><b>대중교통으로 다니니 헛걸음의 손실이 큼</b><p>도착했는데 대표 빵이 품절이거나 웨이팅이 마감됐으면 교통비와 20~30분이 그냥 사라지고, 수업 전까지 남은 시간으로는 다른 곳을 못 간다. 용돈이 빠듯해 한 번의 헛걸음도 아깝다.</p><span class="pp-ev">웨이팅 앱 이용 이유 1위 ‘현재 대기 현황 확인’ 57.6% (엠브레인 2023)</span></div>
             </div>
             <p class="p-why"><b>왜 핵심인가</b>세 문제는 하나로 이어집니다. 즉흥적으로 떠나니 코스를 못 짜고(A1), 급하게 나가니 품절·웨이팅 현황을 놓치고(A2), 결과는 대중교통을 타고 간 헛걸음으로 돌아옵니다(A3). 서연의 시간은 많지만 갑자기 생기는 작은 조각이라, 필요한 건 잘 짜인 계획이 아니라 빠르고 믿을 만한 답입니다.</p>
@@ -942,7 +953,7 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
             <div class="pp-grid">
               <div class="pp"><span class="pp-id">B1 <i>P1·P2</i></span><b>바빠서 계획을 완벽히 짜기 어렵고, 저장한 빵집만 많아 정리가 안 됨</b><p>야근이 잦아 틈틈이 알아보는 흐름이 자꾸 끊긴다. 흩어진 수십 곳 중 여행 지역 빵집을 골라 대표 빵 판매·품절 시간과 웨이팅 방식을 하나씩 찾아야 하고, 끊어서 하다 보니 본 정보를 잊고 다시 찾는다.</p><span class="pp-ev">네이버 지도 장소 저장 1년간 2배 증가 (세계일보 2022.12) · 대전 빵택시의 동선 대행 (하퍼스 바자 2026.05)</span></div>
               <div class="pp"><span class="pp-id">B2 <i>P3</i></span><b>혼자 이동하고 줄 서니 웨이팅이 너무 길면 무리</b><p>줄 서는 동안 다른 곳을 맡아줄 사람이 없고, 빠지면 순서를 잃는다. 한 곳에서 2~3시간을 기다리면 나머지 코스가 무너지고, 산 빵을 들고 종일 서 있을 체력도 없다.</p><span class="pp-ev">성심당 본점 개장 2시간 전부터 줄 (세계일보 2026.09) · 폭염에 200명 줄 (중앙일보 2026.08)</span></div>
-              <div class="pp"><span class="pp-id">B3 <i>P2·P3</i></span><b>비는 날이 적어서 한 곳만 실패해도 손실이 큼</b><p>KTX와 연차를 쓴 하루인데 꼭 가고 싶던 곳의 대표 빵이 도착 전에 품절되거나 원격 웨이팅이 마감되면 되돌릴 방법이 없다. 다시 언제 올지 몰라 그 빵집은 몇 달 뒤로 밀려난다.</p><span class="pp-ev">성심당 줄 선 손님 대부분이 외지인 (중앙일보 2026.08) · 물량 절반이 사전 예약으로 소진, 이틀 연속 품절 (르데스크 2026.02)</span></div>
+              <div class="pp"><span class="pp-id">B3 <i>P1·P3</i></span><b>비는 날이 적어서 한 곳만 실패해도 손실이 큼</b><p>KTX와 연차를 쓴 하루인데 꼭 가고 싶던 곳의 대표 빵이 도착 전에 품절되거나 원격 웨이팅이 마감되면 되돌릴 방법이 없다. 다시 언제 올지 몰라 그 빵집은 몇 달 뒤로 밀려난다.</p><span class="pp-ev">성심당 줄 선 손님 대부분이 외지인 (중앙일보 2026.08) · 물량 절반이 사전 예약으로 소진, 이틀 연속 품절 (르데스크 2026.02)</span></div>
             </div>
             <p class="p-why"><b>왜 핵심인가</b>지원에게 부족한 건 돈이 아니라 시간과 에너지입니다. 떠나기 전엔 계획할 에너지가 없고(B1), 당일엔 혼자 긴 줄을 버틸 체력이 없으며(B2), 하나라도 어긋나면 다시 오기 힘든 원정이 실패로 끝납니다(B3). 대전 빵택시의 인기도 돈을 내서라도 이 피로와 위험을 맡기고 싶다는 수요로 볼 수 있습니다.</p>
           </div>
@@ -975,7 +986,7 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
                 <tr><th>어디로</th><td>연남 등 집(홍대) 근처 핫플</td><td>대전·강릉 등 다른 지역</td></tr>
                 <tr><th>이동</th><td>지하철·버스·도보</td><td>KTX + 택시, 또는 자차</td></tr>
                 <tr><th>앱을 여는 순간</th><td>출발 직전과 이동 중</td><td>출발 며칠 전, 퇴근 후·점심시간</td></tr>
-                <tr><th>핵심 페인포인트</th><td>실시간 확인(P2·P3) + 즉석 코스 짜기(P1)·헛걸음 손실</td><td>계획 피로(P1) + 혼자 긴 웨이팅(P3)·원정 실패 손실</td></tr>
+                <tr><th>핵심 페인포인트</th><td>정보 취합·실시간 확인(P1·P3) + 즉석 코스 짜기(P2)·헛걸음 손실</td><td>계획 피로(P2) + 혼자 긴 웨이팅(P3)·원정 실패 손실</td></tr>
                 <tr><th>가장 두려운 것</th><td>교통비 쓰고 헛걸음, 수업 전까지 못 돌아옴</td><td>한 번뿐인 원정 실패, 계획에 쏟는 피로</td></tr>
                 <tr><th>앱에게 바라는 것</th><td>“지금 가면 뭐 살 수 있어?”</td><td>“저장해둔 거 다 넣고 알아서 짜줘”</td></tr>
                 <tr><th>메인 모드</th><td>동네 모드 (Entry A)</td><td>원정 모드 (Entry B·C)</td></tr>
@@ -1013,7 +1024,7 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
             <li><span class="q">A2</span><span>20대가 출발 전에 확인하는 정보는 무엇이고, 몇 개 앱을 오가는가</span></li>
             <li><span class="q">A3</span><span>즉흥 빵지순례에서 헛걸음한 경험은 얼마나 흔한가, 그때 어떻게 대처했는가</span></li>
             <li><span class="q">B1</span><span>30대는 빵집을 어디에 저장해두고, 몇 곳이나 쌓여 있는가</span></li>
-            <li><span class="q">B1</span><span>30대가 원정 코스를 짜는 데 실제로 몇 시간, 몇 번에 걸쳐 쓰는가 (P1 정량 근거 보완)</span></li>
+            <li><span class="q">B1</span><span>30대가 원정 코스를 짜는 데 실제로 몇 시간, 몇 번에 걸쳐 쓰는가 (P2 정량 근거 보완)</span></li>
             <li><span class="q">B2</span><span>계획이 귀찮아서 빵 여행을 미루거나 포기한 적이 있는가. 혼자 갈 때 몇 분까지 줄을 설 수 있는가</span></li>
             <li><span class="q">공통</span><span>나이보다 “시간·돈 중 무엇이 부족한가”가 행동을 더 잘 가르는가 (예: 시간 많은 30대 프리랜서, 직장인 20대)</span></li>
           </ul>
@@ -1034,9 +1045,9 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
         <p>내 취향과 빵집 운영 정보를 반영해 빵지순례 동선을 자동으로 짜 주고, 대기·품절 상황이 바뀌면 코스를 바로 다시 맞춰 주는 빵지순례 플래너를 제안합니다.</p>
       </div>
       <div class="dir-grid">
-        <div class="dir"><span class="pid">P1</span><b>동선은 앱이 짠다</b><span>영업시간·메뉴 판매 시점·체류 시간·이동 시간을 계산해 방문 순서와 시간표를 만들어 줍니다.</span></div>
-        <div class="dir"><span class="pid">P2</span><b>운영 정보는 한곳에서</b><span>영업시간, 휴무일, 대기 방식, 예상 대기 시간을 매장별로 같은 형식으로 정리해 보여 줍니다.</span></div>
-        <div class="dir"><span class="pid">P3</span><b>현장 변수는 바로 반영</b><span>대기·품절 상황을 확인하고, 문제가 생기면 대체 빵집을 제안하고 남은 일정을 다시 계산합니다.</span></div>
+        <div class="dir"><span class="pid">P1</span><b>정보는 한곳에서</b><span>흩어진 영업시간, 휴무일, 빵 나오는 시간, 대기 방식을 매장별로 같은 형식으로 모아 보여 줍니다.</span></div>
+        <div class="dir"><span class="pid">P2</span><b>동선은 앱이 짠다</b><span>영업시간·메뉴 판매 시점·체류 시간·이동 시간을 계산해 방문 순서와 시간표를 만들어 줍니다.</span></div>
+        <div class="dir"><span class="pid">P3</span><b>현장 변수는 바로 반영</b><span>당일 대기·품절·임시 휴무를 확인하고, 문제가 생기면 대체 빵집을 제안하고 남은 일정을 다시 계산합니다.</span></div>
       </div>
     </article>
 
@@ -1044,10 +1055,10 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
       <div class="sec-head"><span class="no">07</span><h3>주요 기능</h3></div>
       <span class="group-l">핵심 기능 · 페인포인트 해결</span>
       <div class="features">
-        <div class="feat"><h4>맞춤형 코스 자동 생성</h4><p>기준 지역·빵집과 취향 프로필을 바탕으로 영업시간, 메뉴 판매 시점, 체류 시간, 이동 시간을 반영해 방문 순서와 예상 소요 시간 제안</p><span class="ptag">P1</span></div>
-        <div class="feat"><h4>코스 편집 및 재계산</h4><p>빵집 추가·삭제, 방문 순서 변경 시 이동 동선과 소요 시간을 다시 계산</p><span class="ptag">P1</span></div>
-        <div class="feat"><h4>빵집 운영 정보 통합</h4><p>위치, 영업시간, 휴무일, 대표 메뉴, 대기 방식과 예상 대기 시간을 매장별로 한곳에서 확인</p><span class="ptag">P2</span></div>
-        <div class="feat"><h4>실시간 대기·품절 확인 및 웨이팅</h4><p>매장의 현재 대기 인원과 품절 여부를 확인하고, 앱에서 바로 웨이팅 등록</p><span class="ptag">P2</span><span class="ptag">P3</span></div>
+        <div class="feat"><h4>빵집 운영 정보 통합</h4><p>위치, 영업시간, 휴무일, 대표 메뉴, 대기 방식과 예상 대기 시간을 매장별로 한곳에서 확인</p><span class="ptag">P1</span></div>
+        <div class="feat"><h4>맞춤형 코스 자동 생성</h4><p>기준 지역·빵집과 취향 프로필을 바탕으로 영업시간, 메뉴 판매 시점, 체류 시간, 이동 시간을 반영해 방문 순서와 예상 소요 시간 제안</p><span class="ptag">P2</span></div>
+        <div class="feat"><h4>코스 편집 및 재계산</h4><p>빵집 추가·삭제, 방문 순서 변경 시 이동 동선과 소요 시간을 다시 계산</p><span class="ptag">P2</span></div>
+        <div class="feat"><h4>실시간 대기·품절 확인 및 웨이팅</h4><p>매장의 현재 대기 인원과 품절 여부를 확인하고, 앱에서 바로 웨이팅 등록</p><span class="ptag">P3</span></div>
         <div class="feat"><h4>대체 빵집 제안</h4><p>대기가 너무 길거나 품절일 때 주변 대체 빵집을 제안하고 남은 코스를 다시 조정</p><span class="ptag">P3</span></div>
       </div>
       <span class="group-l">보조 기능 · 개인화와 확장</span>
@@ -1124,7 +1135,7 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
         <div class="stage">
           <div class="rail"><span class="dot">4</span></div>
           <div class="s-body">
-            <div class="s-head"><span class="eyebrow">Course · <span class="pref">P1</span></span><h4>코스 확인 및 대표 빵 추천</h4><p>빵집 사이의 이동 시간과 거리, 오픈 시간, 빵집별로 가장 유명한 빵을 한눈에 보여 줍니다.</p></div>
+            <div class="s-head"><span class="eyebrow">Course · <span class="pref">P2</span></span><h4>코스 확인 및 대표 빵 추천</h4><p>빵집 사이의 이동 시간과 거리, 오픈 시간, 빵집별로 가장 유명한 빵을 한눈에 보여 줍니다.</p></div>
             <div class="course">
               <div class="course-top"><b>오늘의 빵지순례 코스</b><span class="badge">예시 · 가상 데이터</span></div>
               <div class="stop"><span class="time">08:10</span><div class="info"><b>빵집 A</b><span class="meta">08:00 오픈 · 대기 약 10분</span><span class="pick">추천 빵 · 소금빵</span></div></div>
@@ -1140,7 +1151,7 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
         <div class="stage">
           <div class="rail"><span class="dot">5</span></div>
           <div class="s-body">
-            <div class="s-head"><span class="eyebrow">Visit · <span class="pref">P2</span> <span class="pref">P3</span></span><h4>빵집 방문 · 실시간 확인과 웨이팅</h4><p>이동하면서 다음 빵집의 대기 인원과 품절 여부를 확인하고, 앱에서 바로 웨이팅을 겁니다.</p></div>
+            <div class="s-head"><span class="eyebrow">Visit · <span class="pref">P3</span></span><h4>빵집 방문 · 실시간 확인과 웨이팅</h4><p>이동하면서 다음 빵집의 대기 인원과 품절 여부를 확인하고, 앱에서 바로 웨이팅을 겁니다.</p></div>
             <div class="flow">
               <div class="box"><b>실시간 상태 확인</b><span>현재 대기 인원, 예상 대기 시간, 품절 여부</span></div>
               <span class="arrow" aria-hidden="true">→</span>
@@ -1194,15 +1205,15 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
         <li>정보 탐색 과정 자체를 사용자가 얼마나 불편하게 느끼는가</li>
         <li>대기 정보가 없어 실제로 헛걸음한 경험이 얼마나 흔한가</li>
         <li>자동 코스 생성과 편집 기능을 얼마나 원하는가</li>
-        <li>여러 빵집의 동선을 직접 짜는 데 실제로 얼마나 시간과 노력이 드는가 (P1 정량 근거 보완)</li>
+        <li>여러 빵집의 동선을 직접 짜는 데 실제로 얼마나 시간과 노력이 드는가 (P2 정량 근거 보완)</li>
       </ul>
       <span class="group-l">인터뷰 질문</span>
       <ol class="qs">
-        <li><span class="q">Q1</span><span>빵지순례를 준비할 때 어떤 채널에서 어떤 정보를 찾았나요? <span class="ptag">P2</span></span></li>
-        <li><span class="q">Q2</span><span>영업시간·휴무일·당일 메뉴·대기 정보를 각각 확인하는 과정에서 번거로움이 있었나요? <span class="ptag">P2</span></span></li>
-        <li><span class="q">Q3</span><span>방문하고 싶은 빵집을 정한 뒤 방문 순서는 어떤 기준으로 정했나요? <span class="ptag">P1</span></span></li>
-        <li><span class="q">Q4</span><span>코스를 자동으로 추천받는다면 어떤 조건을 가장 먼저 반영하고 싶나요? <span class="ptag">P1</span></span></li>
-        <li><span class="q">Q5</span><span>자동 생성된 코스에서 어떤 부분을 직접 수정하고 싶을까요? <span class="ptag">P1</span></span></li>
+        <li><span class="q">Q1</span><span>빵지순례를 준비할 때 어떤 채널에서 어떤 정보를 찾았나요? <span class="ptag">P1</span></span></li>
+        <li><span class="q">Q2</span><span>영업시간·휴무일·당일 메뉴·대기 정보를 각각 확인하는 과정에서 번거로움이 있었나요? <span class="ptag">P1</span></span></li>
+        <li><span class="q">Q3</span><span>방문하고 싶은 빵집을 정한 뒤 방문 순서는 어떤 기준으로 정했나요? <span class="ptag">P2</span></span></li>
+        <li><span class="q">Q4</span><span>코스를 자동으로 추천받는다면 어떤 조건을 가장 먼저 반영하고 싶나요? <span class="ptag">P2</span></span></li>
+        <li><span class="q">Q5</span><span>자동 생성된 코스에서 어떤 부분을 직접 수정하고 싶을까요? <span class="ptag">P2</span></span></li>
         <li><span class="q">Q6</span><span>대기 시간이 예상보다 길거나 원하는 메뉴가 품절되어 코스를 변경한 적이 있나요? <span class="ptag">P3</span></span></li>
       </ol>
       <span class="group-l">서비스 실현 가능성</span>
@@ -1245,7 +1256,7 @@ tbody th{font-weight:600;color:var(--muted);width:22%;font-size:13px}
           </thead>
           <tbody>
             <tr><th scope="row">주요 사용자</th><td>SNS에서 여행 정보를 찾는 여행자</td><td>빵집 탐방을 즐기는 사람</td></tr>
-            <tr><th scope="row">핵심 문제</th><td>SNS에서 저장한 정보를 다른 플랫폼에서 한 번 더 정리해야 함</td><td>효율적인 동선 탐색, 매장마다 다른 운영 정보, 실시간 대기·품절 확인의 어려움</td></tr>
+            <tr><th scope="row">핵심 문제</th><td>SNS에서 저장한 정보를 다른 플랫폼에서 한 번 더 정리해야 함</td><td>흩어진 정보 취합의 번거로움, 동선 직접 구성의 피로, 당일 품절·휴무 실시간 확인의 어려움</td></tr>
             <tr><th scope="row">핵심 경험</th><td>SNS 링크 하나로 여행 코스 완성</td><td>빵집 탐색부터 맞춤형 코스 완성까지</td></tr>
             <tr><th scope="row">차별화 가능성</th><td>SNS 게시물 속 코스 자동 인식과 AI 대체안 추천</td><td>운영 정보와 실시간 대기·품절 상황을 반영한 코스 추천 및 재조정</td></tr>
             <tr><th scope="row">주요 검증 과제</th><td>게시물 속 장소 추출의 정확도, 기존 지도 앱 저장 기능과의 차별화</td><td>실시간 매장 정보 확보 및 정확성</td></tr>
